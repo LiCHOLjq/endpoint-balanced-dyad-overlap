@@ -1,0 +1,124 @@
+{
+  "CollegeMsg": {
+    "full_log": {
+      "dyads": 20296,
+      "endpoint_sum": 715,
+      "cut_sum": 719,
+      "strengthened_dyads": 4,
+      "newly_compulsory_dyads": 3
+    },
+    "twice_observed": {
+      "tests": 7924,
+      "shared": 966,
+      "reversed_dyads": 1504,
+      "fully_shared_pair_hits": 6652,
+      "original": {
+        "pair_hits": 1976,
+        "walk_hits": 1839,
+        "popular_hits": 496
+      },
+      "reversed": {
+        "pair_hits": 1980,
+        "walk_hits": 1848,
+        "popular_hits": 496
+      }
+    }
+  },
+  "email-Eu-core-temporal": {
+    "full_log": {
+      "dyads": 24929,
+      "endpoint_sum": 10694,
+      "cut_sum": 10797,
+      "strengthened_dyads": 7,
+      "newly_compulsory_dyads": 1
+    },
+    "twice_observed": {
+      "tests": 7684,
+      "shared": 572,
+      "reversed_dyads": 1656,
+      "fully_shared_pair_hits": 6388,
+      "original": {
+        "pair_hits": 1336,
+        "walk_hits": 1231,
+        "popular_hits": 558
+      },
+      "reversed": {
+        "pair_hits": 1332,
+        "walk_hits": 1229,
+        "popular_hits": 558
+      }
+    }
+  },
+  "sx-mathoverflow-a2q": {
+    "full_log": {
+      "dyads": 90489,
+      "endpoint_sum": 379,
+      "cut_sum": 380,
+      "strengthened_dyads": 1,
+      "newly_compulsory_dyads": 1
+    },
+    "twice_observed": {
+      "tests": 13206,
+      "shared": 2573,
+      "reversed_dyads": 2006,
+      "fully_shared_pair_hits": 9166,
+      "original": {
+        "pair_hits": 4106,
+        "walk_hits": 3937,
+        "popular_hits": 928
+      },
+      "reversed": {
+        "pair_hits": 4108,
+        "walk_hits": 3928,
+        "popular_hits": 928
+      }
+    }
+  },
+  "jodie-mooc": {
+    "full_log": {
+      "dyads": 178443,
+      "endpoint_sum": 89,
+      "cut_sum": 89,
+      "strengthened_dyads": 0,
+      "newly_compulsory_dyads": 0
+    },
+    "twice_observed": {
+      "tests": 88120,
+      "shared": 3404,
+      "reversed_dyads": 20330,
+      "fully_shared_pair_hits": 70540,
+      "original": {
+        "pair_hits": 21006,
+        "walk_hits": 24387,
+        "popular_hits": 25912
+      },
+      "reversed": {
+        "pair_hits": 21006,
+        "walk_hits": 24634,
+        "popular_hits": 25912
+      }
+    },
+    "comparators": {
+      "pair_hits": {
+        "median_seed": 814,
+        "median_hits": 20934,
+        "minimum_minus_random_hits": {
+          "171": 124,
+          "392": 32,
+          "814": 72
+        },
+        "test_events": 88120
+      },
+      "walk_hits": {
+        "median_seed": 392,
+        "median_hits": 25102,
+        "minimum_minus_random_hits": {
+          "171": -660,
+          "392": -715,
+          "814": -847
+        },
+        "test_events": 88120
+      }
+    }
+  }
+}

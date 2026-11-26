@@ -23,7 +23,9 @@ Across 911,499 events, the audit reproduced the sharp minority counts for all 31
 | MathOverflow | 90,489 | 2,193 | 2,529 | 2,573 |
 | MOOC | 178,443 | 901 | 3,404 | 3,404 |
 
-All four post hoc full-log assignments also passed. The independently verified final intervals for the heterogeneous logs are [295, 342] for CollegeMsg, [345, 767] for EU email, [315, 315] for MathOverflow and [67, 122] for MOOC. These intervals refer to minimum shared ordered-pair counts. A witness for MOOC's upper limit exposes 516 of the 205,875 test events to a previously seen pair, illustrating the difference between counting identities and counting events.
+All four post hoc full-log assignments also passed. The first-round audit bounded the minimum number of shared dyads by [295, 342] for CollegeMsg, [345, 767] for EU email, [315, 315] for MathOverflow and [67, 122] for MOOC. A witness for MOOC's upper limit exposes 516 of the 205,875 test events to a previously seen pair.
+
+The subsequent structural check raised the CollegeMsg lower bound to 300 and the EU email lower bound to 348. Supplementary Table S1 reports the final intervals [300, 342], [348, 767], [315, 315] and [67, 122], respectively. The certificate for each log records the earlier lower bound, the strengthened lower bound and the count in the feasible repaired allocation. [Final certificates](review_bounds/structure.json) · [Derivation of the bounds](review_bounds/README.md)
 
 ## Interpreting the comparison
 

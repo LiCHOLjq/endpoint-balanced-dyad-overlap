@@ -8,7 +8,7 @@ Three SNAP archives are identical to the published inputs previously stored in t
 
 ## Clean replay on Linux
 
-Start in this research directory. The shell commands create a fresh working directory so the supplied evidence remains available for comparison. The commands run sequentially for ease of checking. The original full-log solver used Sparse Blossom on three inputs. On the hub-heavy MOOC stratum, the initial solver was stopped after profiling located a long-running matching call. The alternate implementation reached an independent lower bound with a checked integer assignment. Both backends solve the same objective. Dataset counts and model scores can be checked from the witnesses. Wall-clock limits on the post hoc search can yield different upper bounds, and an optimal split need not be unique.
+Start in the `artifact/` directory containing this guide. The shell commands create a fresh working directory so the supplied evidence remains available for comparison. The commands run sequentially for ease of checking. The original full-log solver used Sparse Blossom on three inputs. On the hub-heavy MOOC stratum, the initial solver was stopped after profiling located a long-running matching call. The alternate implementation reached an independent lower bound with a checked integer assignment. Both backends solve the same objective. Dataset counts and model scores can be checked from the witnesses. Wall-clock limits on the post hoc search can yield different upper bounds, and an optimal split need not be unique.
 
 ```bash
 set -euo pipefail
@@ -45,17 +45,21 @@ python plot_results.py
 
 ### Additions made during peer review
 
-The revised manuscript uses stronger bounds for two complete logs and adds two holdout policies, two controlled overlap levels, and a training-graph walk predictor. From this artifact directory, run the following commands with the pinned research environment. The discrete repair replay reads the starting witnesses and trial budgets and compares the resulting count for every dyad with the archived repaired allocation. Its JSON report is written to standard output.
+The revised manuscript uses stronger bounds for two complete logs and adds two holdout policies, controlled overlap comparisons, and a training-graph walk predictor. In the same shell, the first command below returns to the artifact directory saved before the clean replay. To run this block on its own, start in `artifact/` with the pinned Python environment active. The discrete repair replay compares every dyad count with the archived repaired allocation using the recorded trial budget.
 
 ```bash
+cd "${src:-.}"
 python review_repair.py
 python review_bounds/analyze.py
 review_run=$(mktemp -d)
 python review_prediction/benchmark.py --out "$review_run"
 python review_prediction/verify.py --results "$review_run"
+python review_prediction/compare_allocations.py
 ```
 
-The original server result files retain the first lower bounds. The new structural report supplies the stronger ones in Table 1 and Figure 4. The predictor verification checks positive-event hit numerators and time boundaries using a second scoring implementation. The new prediction scores include a forward-only temporal holdout. [Final bound certificates](review_bounds/structure.json) · [Fixed-count replay](review_repair.json) · [Prediction design, inputs and replay options](review_prediction/README.md)
+Supplementary Table S1 and main-text Figure 4 use the `final_lower` and `final_upper` fields for each log in the structural report. In that report, `old_lower` records the first-round certificate for comparison. [Final bound certificates](review_bounds/structure.json) · [Fixed-count repair replay](review_repair.json)
+
+The predictor verification checks hit numerators and time boundaries using a second scoring implementation. The final comparison command reads the archived dyad counts and allocations and prints JSON to standard output. It reproduces the endpoint and cut bounds in Supplementary Table S1, the fully shared conditional-frequency hit counts and the MOOC comparator differences. For each of the four cohorts, it also scores a second optimal allocation obtained by reversing intact cycles while preserving all shared dyad identities. Two independent scoring implementations agree on all 12 pooled hit numerators for those allocations, one per cohort and predictor. [Prediction design, inputs and replay options](review_prediction/README.md) · [Comparison code](review_prediction/compare_allocations.py) · [Allocation comparisons](review_prediction/results/allocation_comparisons.json)
 
 ### Original runs
 

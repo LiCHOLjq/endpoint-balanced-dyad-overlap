@@ -18,6 +18,10 @@ The three SNAP archives already contain event times. The bundled MOOC timestamp 
 python prepare_mooc.py mooc.csv ../inputs/jodie-mooc.txt.gz mooc_timestamps.txt.gz
 ~~~
 
+### Fixed-overlap comparison
+
+Run `python compare_allocations.py` in this directory to reproduce the additional comparisons in Supplementary Tables S1 and S7. For each exactly-twice cohort, start from the archived minimum-overlap allocation. For each intact dyad that becomes shared at the midpoint, move both of its events to the opposite fold in the minimum allocation. These dyads form a union of directed cycles. The script checks the resulting allocations against all endpoint quotas and the original shared identities, then computes the three pooled hit counts with two scoring implementations. Its JSON output also compares the two full-log event bounds, checks the frequency score at complete sharing, and reports the three MOOC seed comparisons. [Script](compare_allocations.py) · [Saved comparisons](results/allocation_comparisons.json)
+
 ## Saved measurements
 
 Each of the four dataset JSON files in [results](results) contains eight evaluations. `minimum` uses the stored minimum-overlap assignment. `random_171`, `random_392` and `random_814` use the stored random-cost assignments. `midpoint` follows an ordered sequence of intact directed cycles from the optimum towards complete sharing. On each cycle all dyads are changed to share equally. `complete` puts one event of every dyad in each fold. The whole-dyad baseline randomly partitions dyads without any sharing. All seven of these evaluations pool both training directions. `temporal` trains on all events up to `last_train_time` and tests only on events at or after `first_test_time`. Those are consecutive distinct cohort timestamps. The catalog and the exactly-twice membership are known retrospectively for every policy.
