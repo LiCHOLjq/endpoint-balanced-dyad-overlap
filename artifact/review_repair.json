@@ -1,0 +1,71 @@
+{
+  "python": "3.12.3",
+  "ortools": "9.15.6755",
+  "numpy": "2.5.5",
+  "logs": {
+    "CollegeMsg": {
+      "trial_budget": 65605,
+      "attempts_by_tier": [
+        19517,
+        40609,
+        5479
+      ],
+      "accepted_by_tier": [
+        35,
+        79,
+        14
+      ],
+      "verified_dyad_counts": 20296,
+      "shared_dyads": 342,
+      "matches_witness": true
+    },
+    "email-Eu-core-temporal": {
+      "trial_budget": 82186,
+      "attempts_by_tier": [
+        65366,
+        16820,
+        0
+      ],
+      "accepted_by_tier": [
+        16,
+        67,
+        0
+      ],
+      "verified_dyad_counts": 24929,
+      "shared_dyads": 767,
+      "matches_witness": true
+    },
+    "sx-mathoverflow-a2q": {
+      "trial_budget": 26,
+      "attempts_by_tier": [
+        8,
+        18,
+        0
+      ],
+      "accepted_by_tier": [
+        1,
+        2,
+        0
+      ],
+      "verified_dyad_counts": 90489,
+      "shared_dyads": 315,
+      "matches_witness": true
+    },
+    "jodie-mooc": {
+      "trial_budget": 12472,
+      "attempts_by_tier": [
+        7949,
+        4523,
+        0
+      ],
+      "accepted_by_tier": [
+        65,
+        30,
+        0
+      ],
+      "verified_dyad_counts": 178443,
+      "shared_dyads": 122,
+      "matches_witness": true
+    }
+  }
+}

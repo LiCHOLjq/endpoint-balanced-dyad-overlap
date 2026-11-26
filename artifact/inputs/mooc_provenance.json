@@ -1,0 +1,6 @@
+{
+  "url": "https://snap.stanford.edu/jodie/mooc.csv",
+  "sha256_original": "5e29679063c6e416c2ae741d94a8f2b8e996f21e7cbf278488687fb6cb1df15a",
+  "event_rows": 411749,
+  "projection": "first two CSV fields, preserve file order, skip header"
+}

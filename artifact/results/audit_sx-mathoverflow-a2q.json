@@ -1,0 +1,68 @@
+{
+  "dataset": "sx-mathoverflow-a2q",
+  "events": 107581,
+  "dyads": 90489,
+  "minority": {
+    "checked": 90489,
+    "witnesses_plus_degree_bounds": 90484,
+    "residual_cases": 5,
+    "directed_max_flows": 6
+  },
+  "forced": 315,
+  "minority_sum": 380,
+  "analytical": {
+    "mandatory_dyads": 314,
+    "uncovered_required_senders": 0,
+    "uncovered_required_recipients": 0,
+    "required_matching_size": 0,
+    "global_subset_bound": 0,
+    "lower_bound": 314
+  },
+  "joint_bounds": [
+    315,
+    318
+  ],
+  "seen_holdout_events": 473,
+  "holdout_events": 53791,
+  "feasible_baseline_medians": {
+    "balanced_flow": 1019,
+    "refined_flow": 318
+  },
+  "twice": {
+    "bridge_count": 2193,
+    "bridge_plus_residual_parity_lower": 2529,
+    "checked_witness": 2573,
+    "separable_without_matching": true,
+    "median_random_flow": 2807
+  },
+  "prediction": {
+    "checked_minimum_witness_hits": 4106,
+    "checked_popularity_hits": 928,
+    "pooled": 13206,
+    "reported_baseline_median": 4426,
+    "reported_baseline_range": [
+      4416,
+      4430
+    ],
+    "seeded_baselines_replayed": true,
+    "baseline_witness_columns_checked": true
+  },
+  "independent_window_optima": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    0,
+    1,
+    2,
+    1,
+    1
+  ],
+  "repair_witnesses": {
+    "sx-mathoverflow-a2q.csv.gz": {
+      "split": 315,
+      "seen_test_events": 465
+    }
+  }
+}

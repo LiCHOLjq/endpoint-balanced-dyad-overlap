@@ -1,0 +1,34 @@
+[
+  {
+    "method": "minimum_overlap",
+    "seed": null,
+    "shared": 572,
+    "test_events_pooled": 7684,
+    "pair_hits": 1336,
+    "popular_hits": 558
+  },
+  {
+    "method": "balanced_random_cost",
+    "seed": 171,
+    "shared": 790,
+    "test_events_pooled": 7684,
+    "pair_hits": 1646,
+    "popular_hits": 558
+  },
+  {
+    "method": "balanced_random_cost",
+    "seed": 392,
+    "shared": 812,
+    "test_events_pooled": 7684,
+    "pair_hits": 1698,
+    "popular_hits": 558
+  },
+  {
+    "method": "balanced_random_cost",
+    "seed": 814,
+    "shared": 800,
+    "test_events_pooled": 7684,
+    "pair_hits": 1716,
+    "popular_hits": 558
+  }
+]

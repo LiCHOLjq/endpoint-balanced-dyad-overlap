@@ -1,0 +1,68 @@
+{
+  "dataset": "email-Eu-core-temporal",
+  "events": 332334,
+  "dyads": 24929,
+  "minority": {
+    "checked": 24929,
+    "witnesses_plus_degree_bounds": 24222,
+    "residual_cases": 707,
+    "directed_max_flows": 714
+  },
+  "forced": 336,
+  "minority_sum": 10797,
+  "analytical": {
+    "mandatory_dyads": 335,
+    "uncovered_required_senders": 7,
+    "uncovered_required_recipients": 4,
+    "required_matching_size": 1,
+    "global_subset_bound": 0,
+    "lower_bound": 345
+  },
+  "joint_bounds": [
+    345,
+    851
+  ],
+  "seen_holdout_events": 48546,
+  "holdout_events": 166167,
+  "feasible_baseline_medians": {
+    "balanced_flow": 1394,
+    "refined_flow": 854
+  },
+  "twice": {
+    "bridge_count": 266,
+    "bridge_plus_residual_parity_lower": 530,
+    "checked_witness": 572,
+    "separable_without_matching": true,
+    "median_random_flow": 800
+  },
+  "prediction": {
+    "checked_minimum_witness_hits": 1336,
+    "checked_popularity_hits": 558,
+    "pooled": 7684,
+    "reported_baseline_median": 1698,
+    "reported_baseline_range": [
+      1646,
+      1716
+    ],
+    "seeded_baselines_replayed": true,
+    "baseline_witness_columns_checked": true
+  },
+  "independent_window_optima": [
+    9,
+    12,
+    6,
+    5,
+    11,
+    5,
+    14,
+    16,
+    5,
+    7
+  ],
+  "repair_witnesses": {
+    "email-Eu-core-temporal.csv.gz": {
+      "split": 767,
+      "seen_test_events": 47649
+    }
+  }
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "dataset": "CollegeMsg",
+    "allocations_checked": 8,
+    "score_numerators_checked": 24,
+    "time_boundary_checked": true
+  },
+  {
+    "dataset": "email-Eu-core-temporal",
+    "allocations_checked": 8,
+    "score_numerators_checked": 24,
+    "time_boundary_checked": true
+  },
+  {
+    "dataset": "sx-mathoverflow-a2q",
+    "allocations_checked": 8,
+    "score_numerators_checked": 24,
+    "time_boundary_checked": true
+  },
+  {
+    "dataset": "jodie-mooc",
+    "allocations_checked": 8,
+    "score_numerators_checked": 24,
+    "time_boundary_checked": true
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "one_missing_triple": {
+    "hypergraph_vertices": 5,
+    "triples": 9,
+    "proper_colorings": 2,
+    "vertex_deletion_number": 0,
+    "events": 108,
+    "dyads": 64,
+    "individually_forced": 0,
+    "tested_pin_witnesses": 10,
+    "optimum_verified_by_milp": 0,
+    "verified_cut_labels": 64
+  },
+  "all_triples_on_five": {
+    "hypergraph_vertices": 5,
+    "triples": 10,
+    "proper_colorings": 0,
+    "vertex_deletion_number": 1,
+    "events": 120,
+    "dyads": 70,
+    "individually_forced": 0,
+    "tested_pin_witnesses": 10,
+    "optimum_verified_by_milp": 2,
+    "verified_cut_labels": 70
+  },
+  "fano_plane": {
+    "hypergraph_vertices": 7,
+    "triples": 7,
+    "proper_colorings": 0,
+    "vertex_deletion_number": 1,
+    "events": 84,
+    "dyads": 56,
+    "individually_forced": 0,
+    "tested_pin_witnesses": 14,
+    "optimum_verified_by_milp": 2,
+    "verified_cut_labels": 56
+  }
+}

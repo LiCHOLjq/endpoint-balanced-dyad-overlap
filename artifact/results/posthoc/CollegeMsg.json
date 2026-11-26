@@ -1,0 +1,28 @@
+{
+  "initial_upper": 472,
+  "repaired_upper": 342,
+  "lower": 295,
+  "attempts_by_flipped_neighbors": [
+    19517,
+    40609,
+    5479
+  ],
+  "accepted_by_flipped_neighbors": [
+    35,
+    79,
+    14
+  ],
+  "stop": "local_exhaustion",
+  "search_seconds": 43.9040264940013,
+  "audit": {
+    "feasible": true,
+    "global_ok": true,
+    "invalid_counts": 0,
+    "sender_violations": 0,
+    "recipient_violations": 0,
+    "split_count": 342
+  },
+  "budget_seconds": 45.0,
+  "original_witness_sha256": "ba025789170d824775d23e67b320ea60ae2fa1f7551d3eec90fdae03a78e9668",
+  "witness_sha256": "61309ec9bcfc7737db925a681e8d0c0971d4022d954d70e423cf227a7b3228ab"
+}

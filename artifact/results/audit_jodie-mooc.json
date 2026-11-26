@@ -1,0 +1,68 @@
+{
+  "dataset": "jodie-mooc",
+  "events": 411749,
+  "dyads": 178443,
+  "minority": {
+    "checked": 178443,
+    "witnesses_plus_degree_bounds": 178277,
+    "residual_cases": 166,
+    "directed_max_flows": 166
+  },
+  "forced": 54,
+  "minority_sum": 89,
+  "analytical": {
+    "mandatory_dyads": 54,
+    "uncovered_required_senders": 13,
+    "uncovered_required_recipients": 0,
+    "required_matching_size": 0,
+    "global_subset_bound": 0,
+    "lower_bound": 67
+  },
+  "joint_bounds": [
+    67,
+    217
+  ],
+  "seen_holdout_events": 811,
+  "holdout_events": 205875,
+  "feasible_baseline_medians": {
+    "balanced_flow": 3278,
+    "refined_flow": 245
+  },
+  "twice": {
+    "bridge_count": 901,
+    "bridge_plus_residual_parity_lower": 3404,
+    "checked_witness": 3404,
+    "separable_without_matching": true,
+    "median_random_flow": 3446
+  },
+  "prediction": {
+    "checked_minimum_witness_hits": 21006,
+    "checked_popularity_hits": 25912,
+    "pooled": 88120,
+    "reported_baseline_median": 20934,
+    "reported_baseline_range": [
+      20882,
+      20974
+    ],
+    "seeded_baselines_replayed": true,
+    "baseline_witness_columns_checked": true
+  },
+  "independent_window_optima": [
+    2,
+    4,
+    5,
+    1,
+    5,
+    2,
+    6,
+    4,
+    12,
+    4
+  ],
+  "repair_witnesses": {
+    "jodie-mooc.csv.gz": {
+      "split": 122,
+      "seen_test_events": 516
+    }
+  }
+}

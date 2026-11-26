@@ -1,0 +1,68 @@
+{
+  "dataset": "CollegeMsg",
+  "events": 59835,
+  "dyads": 20296,
+  "minority": {
+    "checked": 20296,
+    "witnesses_plus_degree_bounds": 20070,
+    "residual_cases": 226,
+    "directed_max_flows": 230
+  },
+  "forced": 295,
+  "minority_sum": 719,
+  "analytical": {
+    "mandatory_dyads": 292,
+    "uncovered_required_senders": 2,
+    "uncovered_required_recipients": 1,
+    "required_matching_size": 0,
+    "global_subset_bound": 0,
+    "lower_bound": 295
+  },
+  "joint_bounds": [
+    295,
+    472
+  ],
+  "seen_holdout_events": 3007,
+  "holdout_events": 29918,
+  "feasible_baseline_medians": {
+    "balanced_flow": 1322,
+    "refined_flow": 472
+  },
+  "twice": {
+    "bridge_count": 659,
+    "bridge_plus_residual_parity_lower": 924,
+    "checked_witness": 966,
+    "separable_without_matching": true,
+    "median_random_flow": 1190
+  },
+  "prediction": {
+    "checked_minimum_witness_hits": 1976,
+    "checked_popularity_hits": 496,
+    "pooled": 7924,
+    "reported_baseline_median": 2360,
+    "reported_baseline_range": [
+      2332,
+      2366
+    ],
+    "seeded_baselines_replayed": true,
+    "baseline_witness_columns_checked": true
+  },
+  "independent_window_optima": [
+    5,
+    17,
+    15,
+    8,
+    13,
+    16,
+    9,
+    12,
+    7,
+    7
+  ],
+  "repair_witnesses": {
+    "CollegeMsg.csv.gz": {
+      "split": 342,
+      "seen_test_events": 2158
+    }
+  }
+}
