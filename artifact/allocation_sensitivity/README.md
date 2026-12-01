@@ -42,4 +42,19 @@ The six-policy run uses 64 seed values and the earlier, original-ID-sorted `revi
 - The independent replay uses the earlier `review_prediction/verify.py` predictor, which constructs a recipient affinity matrix for the walk. It verified the 1,548 stored vectors and all 4,644 pooled model numerators, including the three-seed whole-dyad runs. `verification.json` records the result. The generation environment is recorded separately for each run.
 - The fixed-cardinality exchange process reached 15, 14, 4 and 64 distinct optimum shared sets and 64 distinct midpoint sets per log. Each of the six endpoint-balanced procedures generated 64 distinct complete allocations on every log. These counts describe the sampled support. The small number of MathOverflow optimum sets is especially relevant when interpreting changes attributed to shared identity.
 
-The execution used the project's designated Linux experiment server.
+## Additional paired analyses
+
+From the parent artifact directory, the following commands reproduce the new comparisons. The paired summary reads the four balanced CSVs. The matched-walk and cycle controls also use the archived allocations.
+
+```sh
+python allocation_sensitivity/paired_diagnostics.py > allocation_sensitivity/results/paired_diagnostics.json
+python allocation_sensitivity/matched_nonbacktracking.py --workers 8
+python allocation_sensitivity/cycle_diagnostics.py --dataset mathoverflow > allocation_sensitivity/results/cycle_diagnostics_mathoverflow.json
+python allocation_sensitivity/cycle_diagnostics.py --dataset mooc > allocation_sensitivity/results/cycle_diagnostics_mooc.json
+```
+
+- [Paired diagnostics](results/paired_diagnostics.json) gives the two exposure-normalized estimates in Table S9, the midpoint identity contrasts in Table S10 and the proportions of shared dyads replaced at each level. Midpoint shifts use the same seed for exchange and retention.
+- [MOOC matched walks](results/matched_nonbacktracking.csv) gives directional hit counts and the change in the minimum-minus-cost contrast at each seed. The [summary](results/matched_nonbacktracking.json) includes input digests and the independent checks of all 256 directional counts.
+- The [MathOverflow witness](results/cycle_diagnostics_mathoverflow.json) lists a four-cycle that yields a fifth minimum shared set outside the four sampled sets. The [MOOC cycle diagnostics](results/cycle_diagnostics_mooc.json) give the rank of the proposed cycle pool and the number of accepted proposals at each level.
+
+The matched-walk and cycle experiments ran on the project's designated Linux experiment server.

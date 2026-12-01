@@ -1,0 +1,215 @@
+{
+  "seeds": 64,
+  "events_per_direction": 44060,
+  "pooled_events_per_allocation": 88120,
+  "scored_allocations": 128,
+  "tiny_direct_enumeration_checks": 32,
+  "independent_direction_checks": 256,
+  "checked_against": "weighted sparse factorization and independent lexicographic top-10",
+  "percentiles": "empirical linear interpolation across the same 64 seeds",
+  "input_sha256": {
+    "jodie-mooc_allocations.csv.gz": "5a2968ce08ca47a5cf57439506398ce9813496d45276ac8cc997f516a657cbe0",
+    "jodie-mooc_balanced.csv": "c5ff34cc9c0896fbfcf8012df34d56f06a1bafe5a5acde5130c29d4471286a60",
+    "jodie-mooc_balanced.npz": "2ec0ec740c2e1730c7f21af17816a91fb5b3e38cdbab9f805d4c01153930b5c4"
+  },
+  "measures": {
+    "min_orient_ordinary": {
+      "hits": {
+        "min": 24906.0,
+        "q05": 24923.6,
+        "median": 25053.0,
+        "q95": 25169.85,
+        "max": 25321.0,
+        "negative": 0,
+        "zero": 0,
+        "positive": 64
+      },
+      "percent_or_percentage_points": {
+        "min": 28.263731275533363,
+        "q05": 28.283704039945526,
+        "median": 28.430549251021333,
+        "q95": 28.563152519291876,
+        "max": 28.73467998184294,
+        "negative": 0,
+        "zero": 0,
+        "positive": 64
+      }
+    },
+    "cost_orient_ordinary": {
+      "hits": {
+        "min": 24878.0,
+        "q05": 24931.75,
+        "median": 25089.5,
+        "q95": 25252.0,
+        "max": 25311.0,
+        "negative": 0,
+        "zero": 0,
+        "positive": 64
+      },
+      "percent_or_percentage_points": {
+        "min": 28.231956423059465,
+        "q05": 28.292952791647753,
+        "median": 28.471970040853382,
+        "q95": 28.656377666817974,
+        "max": 28.72333182024512,
+        "negative": 0,
+        "zero": 0,
+        "positive": 64
+      }
+    },
+    "min_orient_nb": {
+      "hits": {
+        "min": 30631.0,
+        "q05": 30741.35,
+        "median": 30907.0,
+        "q95": 31088.75,
+        "max": 31142.0,
+        "negative": 0,
+        "zero": 0,
+        "positive": 64
+      },
+      "percent_or_percentage_points": {
+        "min": 34.760553790285975,
+        "q05": 34.885780753517935,
+        "median": 35.073763050385836,
+        "q95": 35.28001588742624,
+        "max": 35.340444847934634,
+        "negative": 0,
+        "zero": 0,
+        "positive": 64
+      }
+    },
+    "cost_orient_nb": {
+      "hits": {
+        "min": 30689.0,
+        "q05": 30707.35,
+        "median": 30895.0,
+        "q95": 31045.8,
+        "max": 31066.0,
+        "negative": 0,
+        "zero": 0,
+        "positive": 64
+      },
+      "percent_or_percentage_points": {
+        "min": 34.82637312755334,
+        "q05": 34.84719700408534,
+        "median": 35.06014525646845,
+        "q95": 35.23127553336359,
+        "max": 35.25419881979119,
+        "negative": 0,
+        "zero": 0,
+        "positive": 64
+      }
+    },
+    "min_orient_gain": {
+      "hits": {
+        "min": 5588.0,
+        "q05": 5678.85,
+        "median": 5850.0,
+        "q95": 6070.75,
+        "max": 6232.0,
+        "negative": 0,
+        "zero": 0,
+        "positive": 64
+      },
+      "percent_or_percentage_points": {
+        "min": 6.34135270086246,
+        "q05": 6.4444507489786655,
+        "median": 6.638674534725375,
+        "q95": 6.889185201997276,
+        "max": 7.072174307762142,
+        "negative": 0,
+        "zero": 0,
+        "positive": 64
+      }
+    },
+    "cost_orient_gain": {
+      "hits": {
+        "min": 5512.0,
+        "q05": 5607.95,
+        "median": 5798.0,
+        "q95": 5980.9,
+        "max": 6044.0,
+        "negative": 0,
+        "zero": 0,
+        "positive": 64
+      },
+      "percent_or_percentage_points": {
+        "min": 6.25510667271902,
+        "q05": 6.363992283250114,
+        "median": 6.579664094416705,
+        "q95": 6.787221970040853,
+        "max": 6.858828869723105,
+        "negative": 0,
+        "zero": 0,
+        "positive": 64
+      }
+    },
+    "difference_ordinary": {
+      "hits": {
+        "min": -290.0,
+        "q05": -212.55,
+        "median": -45.5,
+        "q95": 163.2999999999999,
+        "max": 311.0,
+        "negative": 37,
+        "zero": 0,
+        "positive": 27
+      },
+      "percent_or_percentage_points": {
+        "min": -0.32909668633681344,
+        "q05": -0.2412051747616886,
+        "median": -0.05163413527008624,
+        "q95": 0.1853154788924193,
+        "max": 0.35292782569223785,
+        "negative": 37,
+        "zero": 0,
+        "positive": 27
+      }
+    },
+    "difference_nb": {
+      "hits": {
+        "min": -304.0,
+        "q05": -169.8,
+        "median": 21.5,
+        "q95": 187.7,
+        "max": 291.0,
+        "negative": 28,
+        "zero": 0,
+        "positive": 36
+      },
+      "percent_or_percentage_points": {
+        "min": -0.34498411257376305,
+        "q05": -0.19269178393100317,
+        "median": 0.024398547435315478,
+        "q95": 0.21300499319110305,
+        "max": 0.33023150249659555,
+        "negative": 28,
+        "zero": 0,
+        "positive": 36
+      }
+    },
+    "difference_gain": {
+      "hits": {
+        "min": -248.0,
+        "q05": -185.6,
+        "median": 42.0,
+        "q95": 319.3499999999999,
+        "max": 427.0,
+        "negative": 22,
+        "zero": 0,
+        "positive": 42
+      },
+      "percent_or_percentage_points": {
+        "min": -0.2814344076259646,
+        "q05": -0.2106218792555606,
+        "median": 0.04766227871084884,
+        "q95": 0.36240354062641844,
+        "max": 0.48456650022696324,
+        "negative": 22,
+        "zero": 0,
+        "positive": 42
+      }
+    }
+  }
+}

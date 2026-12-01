@@ -1,0 +1,35 @@
+{
+  "observed_optimal_set_digests": [
+    "3af214eed31f828905854714d21629ab79964852ab7b7439a0125a7b3b2e6616",
+    "7a78b9a9083edde3b78da7bdde8d7229e4848aff88a10c18971fb22f2ec69268",
+    "b59faa9f9eae06b59abc34c10c108b4fed168c041eb284034d124b7217730965",
+    "d7168bd2d0a3e828acc0dd79f7e481ad000d5e5ac6b5143ad3213e9e3f9c9ca1"
+  ],
+  "anchor_sha256": "b59faa9f9eae06b59abc34c10c108b4fed168c041eb284034d124b7217730965",
+  "new_set_sha256": "dac12ef4c7539df332874b98076cee73c05eaf2f32436a81ac9a5ead0274a9e1",
+  "construction": "anchored four-cycle",
+  "removed": [
+    [
+      66,
+      1040
+    ],
+    [
+      66,
+      5082
+    ]
+  ],
+  "added": [
+    [
+      121,
+      1040
+    ],
+    [
+      121,
+      5082
+    ]
+  ],
+  "shared": 2573,
+  "fold_a_events": 6603,
+  "quotas_verified": true,
+  "allocation_sha256": "46e53ed714b32970c3f03beca95ea3fd37c62f752b59dc8cfe695d7bf87aac04"
+}

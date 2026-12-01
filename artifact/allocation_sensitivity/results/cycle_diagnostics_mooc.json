@@ -1,0 +1,33 @@
+{
+  "edges": 44060,
+  "vertices": 6485,
+  "components": 1,
+  "cycle_space_dimension": 37576,
+  "forests": 6,
+  "chords_per_forest": 10000,
+  "distinct_pool_cycles": 59987,
+  "pool_binary_rank": 33443,
+  "distinct_proposals_across_seeds": 59979,
+  "levels": {
+    "min_exchange": {
+      "initial_shared": 3404,
+      "eligible_at_anchor": 127,
+      "proposals": 524288,
+      "accepted": 1268,
+      "acceptance_percent": 0.241851806640625,
+      "median_replaced": 24.0,
+      "minimum_replaced": 12,
+      "maximum_replaced": 45
+    },
+    "mid_exchange": {
+      "initial_shared": 23734,
+      "eligible_at_anchor": 11352,
+      "proposals": 524288,
+      "accepted": 143570,
+      "acceptance_percent": 27.383804321289062,
+      "median_replaced": 1939.0,
+      "minimum_replaced": 1844,
+      "maximum_replaced": 2034
+    }
+  }
+}
