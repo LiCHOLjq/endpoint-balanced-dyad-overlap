@@ -10,6 +10,13 @@ The program aggregates every event in the four compressed inputs by ordered send
 
 ## Certificate
 
+From the artifact root, run `python review_bounds/audit_diagnostics.py` with the
+pinned research environment to reproduce [diagnostics.json](diagnostics.json).
+The script counts visits to the original budget-exceeded branch while checking
+the production certificate against each archived result. It also removes the
+bridges from each exactly-twice cohort and compares the archived optimal join
+with the parity bound within each remaining component.
+
 For a role with degree $d$, write $l=\sum q_e$ and $h=\sum(w_e-q_e)$ over its incident compulsory dyads only. Suppose every other incident dyad stays intact. Its contribution to A must then be a subset sum $s$ of the remaining multiplicities. The role with its smaller target $t=\lfloor d/2\rfloor$ can meet the quota in this relaxation only if $t-h\le s\le t-l$. Testing the smaller target suffices for a single role because complementing all its counts maps one target to the other. Taking the compulsory edges' ranges independently can admit locally consistent values that are globally incompatible. Failure of this test therefore certifies the need for an **additional noncompulsory** split. Passing it leaves joint feasibility unresolved.
 
 Let $R$ contain the roles that fail. Draw an edge between two such roles when their dyad exists, has multiplicity at least two and lies outside $F$. If each role chooses an incident additional split in an admissible allocation, edges chosen twice form a matching. Writing $\nu$ for the largest matching size, at least $|R|-\nu$ different additional split dyads are needed. The strengthened lower bound is the maximum of the original certificate and $|F|+|R|-\nu$.
