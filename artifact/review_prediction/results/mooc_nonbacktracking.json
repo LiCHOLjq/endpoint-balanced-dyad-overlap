@@ -1,0 +1,22 @@
+{
+  "events_per_direction": 44060,
+  "hits_by_test_direction": {
+    "minimum": [
+      15137,
+      14947
+    ],
+    "random_171": [
+      15439,
+      15549
+    ],
+    "random_392": [
+      15305,
+      15398
+    ],
+    "random_814": [
+      15360,
+      15416
+    ]
+  },
+  "tiny_direct_checks": 32
+}

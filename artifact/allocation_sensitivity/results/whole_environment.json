@@ -1,0 +1,17 @@
+{
+  "seeds": [
+    171,
+    392,
+    814
+  ],
+  "python": "3.12.3",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "ortools": "9.15.6755",
+  "cycle_pool_sizes": {
+    "CollegeMsg": 0,
+    "email-Eu-core-temporal": 0,
+    "sx-mathoverflow-a2q": 0,
+    "jodie-mooc": 0
+  }
+}

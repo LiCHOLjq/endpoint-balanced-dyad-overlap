@@ -83,7 +83,7 @@ def main():
                handletextpad=.4, borderpad=0)
     fig.text(.53, .891, "Left, middle and right mark minimum, midpoint and complete sharing",
              ha="center", fontsize=8.3)
-    fig.supylabel("Positive-event Hits@10 (%)", x=.012, y=.475, fontsize=9)
+    fig.supylabel("Hits@10 (%)", x=.012, y=.475, fontsize=9)
     fig.supxlabel("Shared dyads / cohort dyads (%)", x=.55, y=.025, fontsize=9)
     fig.savefig(HERE/"sensitivity.pdf",
                 metadata={"Title": "Recipient prediction across three balanced fold designs",

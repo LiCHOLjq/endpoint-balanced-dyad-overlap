@@ -1,0 +1,4 @@
+dataset,method,seed,accepted,fold_a_events,shared,test_events,seen_events,pair_hits,walk_hits,popular_hits,unbalanced_senders,unbalanced_recipients,changed_shared_memberships,shared_sha256,allocation_sha256
+sx-mathoverflow-a2q,whole,171,0,6602,0,13206,0,552,420,844,1411,2108,0,1d8ae89cfbcd9329787979369c5b8869c6a440efd83577280585c6f5628f4cea,5e238a14b93b7e66760c5a98599680e80c69258317ec7e9d4d88ed85601d393e
+sx-mathoverflow-a2q,whole,392,0,6602,0,13206,0,530,364,786,1397,2129,0,1d8ae89cfbcd9329787979369c5b8869c6a440efd83577280585c6f5628f4cea,1bc12eee8476235a07d806c3bf737f450c1da00e06f8932723babdbe396f4878
+sx-mathoverflow-a2q,whole,814,0,6602,0,13206,0,556,388,854,1385,2142,0,1d8ae89cfbcd9329787979369c5b8869c6a440efd83577280585c6f5628f4cea,6bc4c6948ee1be40af9f755ee2b20424c9ac5f0fe8e5920a8eb0562ed894f7e9

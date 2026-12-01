@@ -1,0 +1,8 @@
+{
+  "dataset_count": 4,
+  "balanced": 1536,
+  "whole_dyad": 12,
+  "allocation_vectors_checked": 1548,
+  "independent_pooled_numerators_checked": 4644,
+  "all_checks_passed": true
+}

@@ -1,0 +1,4 @@
+dataset,method,seed,accepted,fold_a_events,shared,test_events,seen_events,pair_hits,walk_hits,popular_hits,unbalanced_senders,unbalanced_recipients,changed_shared_memberships,shared_sha256,allocation_sha256
+CollegeMsg,whole,171,0,3962,0,7924,0,308,164,462,730,911,0,67239b77de2f13ebc1cf4f1b6322ee53c2f20e18f501d96c40f5a92c7d994b6b,94bc147a5cae2daf4769d86e9d15bb1aeef9e0aaa8ade6190a6b6403c663b5b2
+CollegeMsg,whole,392,0,3962,0,7924,0,280,172,416,748,894,0,67239b77de2f13ebc1cf4f1b6322ee53c2f20e18f501d96c40f5a92c7d994b6b,5ceebb7a63f283b181305e002ffc2c92f77414970f596c940aa2cc20dfb9790c
+CollegeMsg,whole,814,0,3962,0,7924,0,310,168,442,742,884,0,67239b77de2f13ebc1cf4f1b6322ee53c2f20e18f501d96c40f5a92c7d994b6b,6842760415dcb0dfc0aabd3fa20eb5f98e27663209603b2718b47a5230ff03d8

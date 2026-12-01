@@ -85,8 +85,10 @@ def full_bounds(records):
     fig.subplots_adjust(left=.155, right=.81, top=.78, bottom=.22)
     style_axes(ax)
     ax.set_yticks(range(4), [r["label"] for r in records])
-    ax.set(xlim=(-1, 54), xlabel="Shared dyads per 1,000 repeated dyads")
-    ax.set_xticks(range(0, 51, 10))
+    ax.set(xscale="log", xlim=(.55, 65), xlabel="Shared dyads per 1,000 repeated dyads (log scale)")
+    ticks = [0.7, 1, 2, 5, 10, 20, 50]
+    ax.set_xticks(ticks, [str(t) for t in ticks])
+    ax.minorticks_off()
     ax.text(1.06, 1.04, "Remaining gap\n(dyads)", ha="left", va="bottom",
             transform=ax.transAxes, fontsize=7.7, linespacing=1.15)
     for i, row in enumerate(records):

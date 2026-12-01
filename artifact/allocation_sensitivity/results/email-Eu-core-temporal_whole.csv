@@ -1,0 +1,4 @@
+dataset,method,seed,accepted,fold_a_events,shared,test_events,seen_events,pair_hits,walk_hits,popular_hits,unbalanced_senders,unbalanced_recipients,changed_shared_memberships,shared_sha256,allocation_sha256
+email-Eu-core-temporal,whole,171,0,3842,0,7684,0,316,252,498,569,630,0,b1d5e216ffd989478a8b92b33b98b13801e7e8a88066718503ffe3395464f094,c961bd75681f5240bb3ad0c093d6145137f7772bc1c44b1ec7ced35b4f7792f9
+email-Eu-core-temporal,whole,392,0,3842,0,7684,0,294,264,426,559,629,0,b1d5e216ffd989478a8b92b33b98b13801e7e8a88066718503ffe3395464f094,57f6bb4fb8a275c8ddef574ec59cec16523ab48450e28f792610d74dd00619e3
+email-Eu-core-temporal,whole,814,0,3842,0,7684,0,274,234,402,564,630,0,b1d5e216ffd989478a8b92b33b98b13801e7e8a88066718503ffe3395464f094,f315ff3c9fe79c28ec55fd70b44a1f86e9014106f9b6a615327b0530b3100319

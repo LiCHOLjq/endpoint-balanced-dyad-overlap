@@ -1,0 +1,413 @@
+{
+  "CollegeMsg": {
+    "exposure_by_policy": {
+      "minimum": {
+        "test_events": 7924,
+        "exposed_events": 1932,
+        "percent": 24.381625441696112
+      },
+      "random_171": {
+        "test_events": 7924,
+        "exposed_events": 2344,
+        "percent": 29.581019687026753
+      },
+      "random_392": {
+        "test_events": 7924,
+        "exposed_events": 2404,
+        "percent": 30.33821302372539
+      },
+      "random_814": {
+        "test_events": 7924,
+        "exposed_events": 2380,
+        "percent": 30.035335689045937
+      },
+      "midpoint": {
+        "test_events": 7924,
+        "exposed_events": 4940,
+        "percent": 62.34225138818778
+      },
+      "complete": {
+        "test_events": 7924,
+        "exposed_events": 7924,
+        "percent": 100.0
+      },
+      "temporal": {
+        "test_events": 3962,
+        "exposed_events": 252,
+        "percent": 6.360424028268551
+      },
+      "cycle_reversal": {
+        "test_events": 7924,
+        "exposed_events": 1932,
+        "percent": 24.381625441696112
+      },
+      "shuffle_171": {
+        "test_events": 7924,
+        "exposed_events": 0,
+        "percent": 0.0
+      },
+      "shuffle_392": {
+        "test_events": 7924,
+        "exposed_events": 0,
+        "percent": 0.0
+      },
+      "shuffle_814": {
+        "test_events": 7924,
+        "exposed_events": 0,
+        "percent": 0.0
+      }
+    },
+    "predictor_contrasts": {
+      "pair_hits": {
+        "median_seed": 392,
+        "tied_median_seeds": [
+          392
+        ],
+        "median_hits": 2360,
+        "minimum_minus_median_hits": -384,
+        "removed_exposed_events": 472,
+        "change_pp": -4.846037354871277,
+        "exposure_reduction_pp": 5.956587582029278,
+        "score_change_per_exposure_reduction": -0.8135593220338984,
+        "three_seed_range_pp": 0.4290762241292277,
+        "seedwise_change_pp": {
+          "171": -4.492680464411913,
+          "392": -4.846037354871277,
+          "814": -4.921756688541141
+        }
+      },
+      "walk_hits": {
+        "median_seed": 814,
+        "tied_median_seeds": [
+          814
+        ],
+        "median_hits": 2215,
+        "minimum_minus_median_hits": -376,
+        "removed_exposed_events": 448,
+        "change_pp": -4.745078243311458,
+        "exposure_reduction_pp": 5.6537102473498235,
+        "score_change_per_exposure_reduction": -0.8392857142857143,
+        "three_seed_range_pp": 0.5047955577990914,
+        "seedwise_change_pp": {
+          "171": -4.593639575971731,
+          "392": -5.098435133770823,
+          "814": -4.745078243311458
+        }
+      }
+    }
+  },
+  "email-Eu-core-temporal": {
+    "exposure_by_policy": {
+      "minimum": {
+        "test_events": 7684,
+        "exposed_events": 1144,
+        "percent": 14.888079125455493
+      },
+      "random_171": {
+        "test_events": 7684,
+        "exposed_events": 1580,
+        "percent": 20.56220718375846
+      },
+      "random_392": {
+        "test_events": 7684,
+        "exposed_events": 1624,
+        "percent": 21.13482561166059
+      },
+      "random_814": {
+        "test_events": 7684,
+        "exposed_events": 1600,
+        "percent": 20.82248828735034
+      },
+      "midpoint": {
+        "test_events": 7684,
+        "exposed_events": 4456,
+        "percent": 57.990629880270696
+      },
+      "complete": {
+        "test_events": 7684,
+        "exposed_events": 7684,
+        "percent": 100.0
+      },
+      "temporal": {
+        "test_events": 3842,
+        "exposed_events": 810,
+        "percent": 21.082769390942218
+      },
+      "cycle_reversal": {
+        "test_events": 7684,
+        "exposed_events": 1144,
+        "percent": 14.888079125455493
+      },
+      "shuffle_171": {
+        "test_events": 7684,
+        "exposed_events": 0,
+        "percent": 0.0
+      },
+      "shuffle_392": {
+        "test_events": 7684,
+        "exposed_events": 0,
+        "percent": 0.0
+      },
+      "shuffle_814": {
+        "test_events": 7684,
+        "exposed_events": 0,
+        "percent": 0.0
+      }
+    },
+    "predictor_contrasts": {
+      "pair_hits": {
+        "median_seed": 392,
+        "tied_median_seeds": [
+          392
+        ],
+        "median_hits": 1698,
+        "minimum_minus_median_hits": -362,
+        "removed_exposed_events": 480,
+        "change_pp": -4.711087975013014,
+        "exposure_reduction_pp": 6.246746486205102,
+        "score_change_per_exposure_reduction": -0.7541666666666667,
+        "three_seed_range_pp": 0.9109838625715773,
+        "seedwise_change_pp": {
+          "171": -4.034357105674128,
+          "392": -4.711087975013014,
+          "814": -4.945340968245706
+        }
+      },
+      "walk_hits": {
+        "median_seed": 814,
+        "tied_median_seeds": [
+          814
+        ],
+        "median_hits": 1615,
+        "minimum_minus_median_hits": -384,
+        "removed_exposed_events": 456,
+        "change_pp": -4.997397188964081,
+        "exposure_reduction_pp": 5.9344091618948465,
+        "score_change_per_exposure_reduction": -0.8421052631578947,
+        "three_seed_range_pp": 0.676730869338886,
+        "seedwise_change_pp": {
+          "171": -4.6069755335762625,
+          "392": -5.283706402915148,
+          "814": -4.997397188964081
+        }
+      }
+    }
+  },
+  "sx-mathoverflow-a2q": {
+    "exposure_by_policy": {
+      "minimum": {
+        "test_events": 13206,
+        "exposed_events": 5146,
+        "percent": 38.967136150234744
+      },
+      "random_171": {
+        "test_events": 13206,
+        "exposed_events": 5614,
+        "percent": 42.510979857640464
+      },
+      "random_392": {
+        "test_events": 13206,
+        "exposed_events": 5602,
+        "percent": 42.42011207027109
+      },
+      "random_814": {
+        "test_events": 13206,
+        "exposed_events": 5622,
+        "percent": 42.571558382553384
+      },
+      "midpoint": {
+        "test_events": 13206,
+        "exposed_events": 9158,
+        "percent": 69.34726639406331
+      },
+      "complete": {
+        "test_events": 13206,
+        "exposed_events": 13206,
+        "percent": 100.0
+      },
+      "temporal": {
+        "test_events": 6603,
+        "exposed_events": 833,
+        "percent": 12.61547781311525
+      },
+      "cycle_reversal": {
+        "test_events": 13206,
+        "exposed_events": 5146,
+        "percent": 38.967136150234744
+      },
+      "shuffle_171": {
+        "test_events": 13206,
+        "exposed_events": 0,
+        "percent": 0.0
+      },
+      "shuffle_392": {
+        "test_events": 13206,
+        "exposed_events": 0,
+        "percent": 0.0
+      },
+      "shuffle_814": {
+        "test_events": 13206,
+        "exposed_events": 0,
+        "percent": 0.0
+      }
+    },
+    "predictor_contrasts": {
+      "pair_hits": {
+        "median_seed": 814,
+        "tied_median_seeds": [
+          814
+        ],
+        "median_hits": 4426,
+        "minimum_minus_median_hits": -320,
+        "removed_exposed_events": 476,
+        "change_pp": -2.423140996516735,
+        "exposure_reduction_pp": 3.604422232318643,
+        "score_change_per_exposure_reduction": -0.6722689075630253,
+        "three_seed_range_pp": 0.10601241859760714,
+        "seedwise_change_pp": {
+          "171": -2.347417840375587,
+          "392": -2.453430258973194,
+          "814": -2.423140996516735
+        }
+      },
+      "walk_hits": {
+        "median_seed": 392,
+        "tied_median_seeds": [
+          392,
+          814
+        ],
+        "median_hits": 4275,
+        "minimum_minus_median_hits": -338,
+        "removed_exposed_events": 456,
+        "change_pp": -2.559442677570801,
+        "exposure_reduction_pp": 3.452975920036347,
+        "score_change_per_exposure_reduction": -0.7412280701754386,
+        "three_seed_range_pp": 0.06057852491291837,
+        "seedwise_change_pp": {
+          "171": -2.498864152657883,
+          "392": -2.559442677570801,
+          "814": -2.559442677570801
+        }
+      }
+    }
+  },
+  "jodie-mooc": {
+    "exposure_by_policy": {
+      "minimum": {
+        "test_events": 88120,
+        "exposed_events": 6808,
+        "percent": 7.725828415796641
+      },
+      "random_171": {
+        "test_events": 88120,
+        "exposed_events": 6876,
+        "percent": 7.802995914661825
+      },
+      "random_392": {
+        "test_events": 88120,
+        "exposed_events": 6896,
+        "percent": 7.825692237857467
+      },
+      "random_814": {
+        "test_events": 88120,
+        "exposed_events": 6892,
+        "percent": 7.8211529732183385
+      },
+      "midpoint": {
+        "test_events": 88120,
+        "exposed_events": 47468,
+        "percent": 53.86745347253745
+      },
+      "complete": {
+        "test_events": 88120,
+        "exposed_events": 88120,
+        "percent": 100.0
+      },
+      "temporal": {
+        "test_events": 44060,
+        "exposed_events": 3236,
+        "percent": 7.34453018610985
+      },
+      "cycle_reversal": {
+        "test_events": 88120,
+        "exposed_events": 6808,
+        "percent": 7.725828415796641
+      },
+      "shuffle_171": {
+        "test_events": 88120,
+        "exposed_events": 0,
+        "percent": 0.0
+      },
+      "shuffle_392": {
+        "test_events": 88120,
+        "exposed_events": 0,
+        "percent": 0.0
+      },
+      "shuffle_814": {
+        "test_events": 88120,
+        "exposed_events": 0,
+        "percent": 0.0
+      }
+    },
+    "predictor_contrasts": {
+      "pair_hits": {
+        "median_seed": 814,
+        "tied_median_seeds": [
+          814
+        ],
+        "median_hits": 20934,
+        "minimum_minus_median_hits": 72,
+        "removed_exposed_events": 84,
+        "change_pp": 0.0817067635043123,
+        "exposure_reduction_pp": 0.09532455742169768,
+        "score_change_per_exposure_reduction": 0.8571428571428571,
+        "three_seed_range_pp": 0.10440308669995461,
+        "seedwise_change_pp": {
+          "171": 0.1407172038129823,
+          "392": 0.03631411711302769,
+          "814": 0.0817067635043123
+        }
+      },
+      "walk_hits": {
+        "median_seed": 392,
+        "tied_median_seeds": [
+          392
+        ],
+        "median_hits": 25102,
+        "minimum_minus_median_hits": -715,
+        "removed_exposed_events": 88,
+        "change_pp": -0.8113935542442124,
+        "exposure_reduction_pp": 0.09986382206082614,
+        "score_change_per_exposure_reduction": -8.125,
+        "three_seed_range_pp": 0.21221062187925557,
+        "seedwise_change_pp": {
+          "171": -0.7489786654561961,
+          "392": -0.8113935542442124,
+          "814": -0.9611892873354516
+        }
+      }
+    },
+    "shared_set_comparison": {
+      "intact_both": {
+        "dyads": 38546,
+        "minimum_hits": 13328,
+        "seed_814_hits": 13192
+      },
+      "shared_both": {
+        "dyads": 1336,
+        "minimum_hits": 2658,
+        "seed_814_hits": 2658
+      },
+      "minimum_only": {
+        "dyads": 2068,
+        "minimum_hits": 3896,
+        "seed_814_hits": 1122
+      },
+      "seed_814_only": {
+        "dyads": 2110,
+        "minimum_hits": 1124,
+        "seed_814_hits": 3962
+      }
+    }
+  }
+}

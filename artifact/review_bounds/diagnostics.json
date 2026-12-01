@@ -1,0 +1,94 @@
+{
+  "CollegeMsg": {
+    "senders": 1350,
+    "recipients": 1862,
+    "original_cap_skips": {
+      "senders": [],
+      "recipients": [],
+      "global": false
+    },
+    "cohort_bridges": 659,
+    "nontrivial_bridge_free_components": [
+      {
+        "vertices": 1277,
+        "edges": 3303,
+        "odd_senders": 239,
+        "odd_recipients": 265,
+        "parity_floor": 265,
+        "witness_join": 307,
+        "excess": 42
+      }
+    ],
+    "parity_bound": 924,
+    "cohort_optimum": 966
+  },
+  "email-Eu-core-temporal": {
+    "senders": 824,
+    "recipients": 965,
+    "original_cap_skips": {
+      "senders": [],
+      "recipients": [],
+      "global": false
+    },
+    "cohort_bridges": 266,
+    "nontrivial_bridge_free_components": [
+      {
+        "vertices": 1166,
+        "edges": 3576,
+        "odd_senders": 264,
+        "odd_recipients": 264,
+        "parity_floor": 264,
+        "witness_join": 306,
+        "excess": 42
+      }
+    ],
+    "parity_bound": 530,
+    "cohort_optimum": 572
+  },
+  "sx-mathoverflow-a2q": {
+    "senders": 10379,
+    "recipients": 16005,
+    "original_cap_skips": {
+      "senders": [],
+      "recipients": [],
+      "global": false
+    },
+    "cohort_bridges": 2193,
+    "nontrivial_bridge_free_components": [
+      {
+        "vertices": 1540,
+        "edges": 4410,
+        "odd_senders": 248,
+        "odd_recipients": 336,
+        "parity_floor": 336,
+        "witness_join": 380,
+        "excess": 44
+      }
+    ],
+    "parity_bound": 2529,
+    "cohort_optimum": 2573
+  },
+  "jodie-mooc": {
+    "senders": 7047,
+    "recipients": 97,
+    "original_cap_skips": {
+      "senders": [],
+      "recipients": [],
+      "global": false
+    },
+    "cohort_bridges": 901,
+    "nontrivial_bridge_free_components": [
+      {
+        "vertices": 5584,
+        "edges": 43159,
+        "odd_senders": 2503,
+        "odd_recipients": 43,
+        "parity_floor": 2503,
+        "witness_join": 2503,
+        "excess": 0
+      }
+    ],
+    "parity_bound": 3404,
+    "cohort_optimum": 3404
+  }
+}
